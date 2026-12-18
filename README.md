@@ -15,7 +15,7 @@ whisper.cppのVulkan版を、Windowsの画面から操作するための簡易GU
 ## できること
 
 * 入力ファイルを、ファイル選択かドラッグ&ドロップで指定する（m4a、mp3、wav、aac、flac、ogg、mp4、mkv）
-* `models`フォルダーにあるWhisperのモデルを一覧から選ぶ（`ggml-large-v3.bin`があれば、それが既定で選ばれる）
+* `models`フォルダにあるWhisperのモデルを一覧から選ぶ（`ggml-large-v3.bin`があれば、それが既定で選ばれる）
 * 言語を`ja`、`en`、`auto`（自動判定）から選ぶ
 * VADで無音や雑音の区間を飛ばす（VADのモデルは`models`フォルダーから自動で探す）
 * 先頭から指定した分だけを処理する（テスト用、1〜600分）
@@ -40,7 +40,7 @@ whisper.cppのVulkan版を、Windowsの画面から操作するための簡易GU
 
 ## フォルダー構成
 
-作業フォルダー（例 `D:\whisper`）の直下に、次のように置きます。
+作業フォルダ（例 `D:\whisper`）の直下に、次のように置きます。
 
 ```text
 D:\whisper\
@@ -87,8 +87,8 @@ D:\whisper\
 
 * Windows 11
 * Windows PowerShell 5.1
-* AMD Radeon AI PRO R9700（ドライバー 32.0.32029.2010）
-* whisper.cpp [コミットID]
+* AMD Radeon AI PRO R9700（ドライバ 32.0.32029.2010）
+* whisper.cpp （コミットID c331e9ca30b539cb5104150cabd654b6d6cd011c）
 * ggml-large-v3.bin、ggml-silero-v6.2.0.bin
 
 [動作確認の範囲（起動のみ、5分のテストまで、など）]
