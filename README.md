@@ -88,7 +88,7 @@ D:\whisper\
 * Windows 11
 * Windows PowerShell 5.1
 * AMD Radeon AI PRO R9700（ドライバ 32.0.32029.2010）
-* whisper.cpp （コミットID c331e9ca30b539cb5104150cabd654b6d6cd011c）
+* whisper.cpp コミット [c331e9c](https://github.com/ggml-org/whisper.cpp/commit/c331e9ca30b539cb5104150cabd654b6d6cd011c)
 * ggml-large-v3.bin、ggml-silero-v6.2.0.bin
 
 [動作確認の範囲（起動のみ、5分のテストまで、など）]
