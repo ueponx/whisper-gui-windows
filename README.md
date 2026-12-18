@@ -10,7 +10,7 @@ whisper.cppのVulkan版を、Windowsの画面から操作するための簡易GU
 
 作り方や、オプションの選び方を検証した経緯は、次の記事に書いています。
 
-* [【AMD Radeon】whisper.cppのVulkan版を動かして日本語の録音を文字起こししてみた（uepon日々の備忘録）](https://uepon.hatenadiary.com/entry/XXXX/XX/XX/XXXXXX)
+* [【AMD Radeon】whisper.cppのVulkan版を動かして日本語の録音を文字起こししてみた（uepon日々の備忘録）](https://uepon.hatenadiary.com/entry/2026/12/19/002412)
 
 ## できること
 
